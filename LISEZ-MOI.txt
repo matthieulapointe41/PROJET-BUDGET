@@ -1,0 +1,22 @@
+# 💰 MATT APP BUGET
+
+Ton tableau de bord financier 100% local et privé.
+
+## 🚀 Lancer l'application
+Double-clique sur `DEMARRER-MATT-APP.bat`. Le navigateur s'ouvre sur http://localhost:3000
+
+## 🖼️ Fond d'écran
+Dépose ta photo dans `public/wallpaper.jpg`.
+
+## 🔒 Sécurité
+- Données 100% locales (`data/db.json`)
+- Crypto : lecture seule via adresses publiques (jamais ta seed)
+- Aucun mot de passe stocké
+
+## 💾 Sauvegarde
+Bouton JSON = backup complet. Bouton CSV = export transactions.
+
+## 🛠️ Lancer manuellement
+`node server.js` puis http://localhost:3000
+
+© 2026 MATT APP BUGET
