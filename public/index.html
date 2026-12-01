@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATT APP BUGET</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="wallpaper"></div>
+  <div class="overlay"></div>
+  <div class="app">
+    <header class="topbar">
+      <button id="themeBtn" class="theme-btn" title="Changer de theme">🌙</button>
+      <h1 class="logo">MATT <span>APP BUGET</span></h1>
+      <p class="tagline">Ton argent, centralisé au même endroit.</p>
+    </header>
+    <section class="cards">
+      <div class="card income"><span class="card-label">Entrées</span><span class="card-value" id="totalIncome">0 $</span></div>
+      <div class="card expense"><span class="card-label">Sorties</span><span class="card-value" id="totalExpense">0 $</span></div>
+      <div class="card balance"><span class="card-label">Solde net</span><span class="card-value" id="totalBalance">0 $</span></div>
+      <div class="card subs"><span class="card-label">Abonnements / mois</span><span class="card-value" id="totalSubs">0 $</span></div>
+      <div class="card fixed"><span class="card-label">Dépenses fixes / mois</span><span class="card-value" id="totalFixed">0 $</span></div>
+      <div class="card worth"><span class="card-label">Patrimoine net estimé</span><span class="card-value" id="totalWorth">0 $</span></div>
+    </section>
+    <div class="grid">
+      <div class="col">
+        <section class="panel"><h2>⚠️ Échéances à surveiller</h2><ul id="alerts" class="alerts"></ul></section>
+        <section class="panel"><h2>📊 Entrées vs Sorties</h2><canvas id="chart"></canvas></section>
+        <section class="panel"><h2>🥧 Où part mon argent (par catégorie)</h2><canvas id="catChart"></canvas></section>
+        <section class="panel"><h2>📈 Évolution mensuelle</h2><canvas id="monthChart"></canvas></section>
+        <section class="panel"><h2>🎯 Objectifs d'épargne</h2>
+          <form id="goalForm" class="form">
+            <input name="name" placeholder="Objectif (ex: Fonds d'urgence)" required />
+            <input name="target" type="number" step="0.01" placeholder="Cible ($)" required />
+            <input name="saved" type="number" step="0.01" placeholder="Déjà épargné ($)" />
+            <button type="submit">Ajouter</button>
+          </form>
+          <ul id="goalList" class="goals"></ul>
+        </section>
+        <section class="panel"><h2>📥 Importer un relevé (CSV)</h2>
+          <p class="hint">Format CSV : <code>nom,montant,type,categorie,date</code><br/>Exemple : <code>Epicerie,120,expense,Alimentation,2026-11-03</code></p>
+          <input type="file" id="csvFile" accept=".csv" />
+          <div id="importMsg" class="hint"></div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="panel"><h2>➕ Ajouter une transaction</h2>
+          <form id="txForm" class="form">
+            <input name="name" placeholder="Nom (ex: Épicerie)" required />
+            <input name="amount" type="number" step="0.01" placeholder="Montant ($)" required />
+            <select name="type"><option value="expense">Sortie 💸</option><option value="income">Entrée 💰</option></select>
+            <input name="category" placeholder="Catégorie" />
+            <input name="date" type="date" required />
+            <button type="submit">Ajouter</button>
+          </form>
+          <input id="txSearch" class="search" placeholder="🔍 Rechercher une transaction..." />
+          <div class="export-row"><button type="button" id="exportJson">💾 JSON</button><button type="button" id="exportCsv">📄 CSV</button></div>
+          <ul id="txList" class="list"></ul>
+        </section>
+        <section class="panel"><h2>🏠 Dépenses fixes (loyer, Hydro, bouffe...)</h2>
+          <form id="fixedForm" class="form">
+            <input name="name" placeholder="Nom (ex: Loyer)" required />
+            <input name="amount" type="number" step="0.01" placeholder="Montant ($)" required />
+            <input name="category" placeholder="Catégorie" />
+            <input name="dueDay" type="number" min="1" max="31" placeholder="Jour échéance (1-31)" />
+            <button type="submit">Ajouter</button>
+          </form>
+          <ul id="fixedList" class="list"></ul>
+        </section>
+        <section class="panel"><h2>🔔 Abonnements & échéances</h2>
+          <form id="subForm" class="form">
+            <input name="name" placeholder="Nom (ex: Hydro-Québec)" required />
+            <input name="amount" type="number" step="0.01" placeholder="Montant ($)" required />
+            <select name="cycle"><option>Mensuel</option><option>Annuel</option></select>
+            <input name="endDate" type="date" required />
+            <label class="check"><input type="checkbox" name="autoRenew" /> Renouvellement auto</label>
+            <button type="submit">Ajouter</button>
+          </form>
+          <ul id="subList" class="list"></ul>
+        </section>
+        <section class="panel"><h2>₿ Portefeuilles crypto (Ledger, lecture seule)</h2>
+          <form id="walletForm" class="form">
+            <input name="name" placeholder="Nom (ex: Ledger Flex)" required />
+            <select name="chain"><option value="BTC">Bitcoin (BTC)</option><option value="ETH">Ethereum (ETH)</option><option value="MANUAL">Autre (saisie manuelle)</option></select>
+            <input name="address" placeholder="Adresse publique (BTC/ETH) — jamais ta seed" />
+            <input name="manualBalance" type="number" step="0.00000001" placeholder="Solde manuel (si autre chaine)" />
+            <button type="submit">Ajouter</button>
+          </form>
+          <ul id="walletList" class="list"></ul>
+        </section>
+      </div>
+    </div>
+    <footer>© 2026 MATT APP BUGET — Données 100% locales sur ton PC 🔒</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
