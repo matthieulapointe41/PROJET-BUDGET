@@ -1,0 +1,10 @@
+{
+  "name": "matt-app-budget",
+  "version": "1.0.0",
+  "description": "MATT APP BUGET - tableau de bord financier centralise",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
