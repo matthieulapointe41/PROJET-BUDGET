@@ -1,0 +1,183 @@
+============================================================
+   💰 MATT APP BUGET - LE GUIDE COMPLET (version "je suis une burne")
+============================================================
+
+Salut Matt ! Ici je t'explique TOUT, étape par étape, sans
+technique compliqué. Prends ton temps, lis tranquillement.
+Tu vas voir, c'est simple. 😎
+
+
+============================================================
+ PARTIE 1 : OUVRIR TON BUDGET (le plus important)
+============================================================
+
+🖥️  FAÇON FACILE (recommandée) :
+   - Tu as maintenant une ICÔNE "MATT APP BUGET" dans le
+     MENU DÉMARRER (pas sur le bureau).
+   - Clique le bouton Démarrer, tape "MATT", puis clique
+     "MATT APP BUGET".
+   - (Astuce : clic droit -> Épingler au menu Démarrer pour
+      l'avoir en tuile fixe.)
+   - Une fenêtre noire s'ouvre + ton navigateur s'ouvre tout seul.
+   - TON BUDGET APPARAÎT ! 🎉
+
+   ⚠️ IMPORTANT : ne ferme PAS la fenêtre noire tant que tu
+      utilises le budget. C'est le "moteur". Quand t'as fini,
+      ferme la fenêtre noire.
+
+🖥️  FAÇON MANUELLE (si l'icône marche pas) :
+   1. Ouvre le dossier : Documents\WSLLINUXVSCODE
+   2. Double-clique sur le fichier "DEMARRER-MATT-APP.bat"
+
+
+============================================================
+ PARTIE 2 : AJOUTER UNE DÉPENSE OU UN REVENU
+============================================================
+
+   - Dans la section "Ajouter une transaction" :
+       * Nom     = ex: Épicerie
+       * Montant = ex: 120
+       * Type    = Sortie (dépense) ou Entrée (revenu)
+       * Catégorie = ex: Alimentation
+       * Date    = la date
+   - Clique "Ajouter". C'est fait ! ✅
+
+   💡 Le solde et les graphiques se mettent à jour tout seuls.
+
+
+============================================================
+ PARTIE 3 : LES DÉPENSES FIXES (loyer, Hydro, etc.)
+============================================================
+
+   - Section "Dépenses fixes" :
+       * Nom      = ex: Loyer
+       * Montant  = ex: 950
+       * Catégorie= ex: Logement
+       * Jour     = le jour du mois (ex: 1 pour le 1er)
+   - Clique "Ajouter".
+   💡 Elles sont triées par jour d'échéance automatiquement.
+
+
+============================================================
+ PARTIE 4 : LES ABONNEMENTS & ÉCHÉANCES
+============================================================
+
+   - Section "Abonnements & échéances" :
+       * Nom      = ex: Netflix
+       * Montant  = ex: 18
+       * Cycle    = Mensuel ou Annuel
+       * Date de fin = quand ça se termine / renouvelle
+       * Renouvellement auto = oui/non
+   - Clique "Ajouter".
+
+   🔔 En haut, la section "Échéances à surveiller" te prévient :
+       🔴 ROUGE   = ça finit dans 7 jours ou moins (URGENT)
+       🟠 ORANGE  = ça finit dans 30 jours ou moins
+       🟢 VERT    = t'es tranquille
+
+
+============================================================
+ PARTIE 5 : AJOUTER TA CRYPTO (Ledger) - LECTURE SEULE
+============================================================
+
+   ⚠️  TRÈS IMPORTANT : on ne met JAMAIS ta phrase secrète
+      (les 24 mots). JAMAIS. On met seulement ton ADRESSE
+      PUBLIQUE (celle qu'on peut partager sans danger).
+
+   Comment trouver ton adresse publique :
+   1. Ouvre Ledger Live sur ton PC
+   2. Va sur ton compte Bitcoin (ou Ethereum)
+   3. Clique "Recevoir" (Receive)
+   4. COPIE l'adresse qui s'affiche
+   5. Colle-la dans la section "Portefeuilles crypto"
+   6. Choisis BTC ou ETH, puis "Ajouter"
+
+   💡 Le solde s'affiche EN DIRECT depuis la blockchain.
+   💡 Pour une autre crypto : choisis "Autre" et tape le solde
+      à la main.
+
+
+============================================================
+ PARTIE 6 : OBJECTIFS D'ÉPARGNE
+============================================================
+
+   - Section "Objectifs d'épargne" :
+       * Nom    = ex: Fonds d'urgence
+       * Cible  = ex: 5000
+       * Déjà épargné = ex: 1200
+   - Une BARRE DE PROGRESSION se remplit toute seule.
+   - 🎉 Quand t'atteins 100%, l'app te félicite !
+
+
+============================================================
+ PARTIE 7 : IMPORTER UN RELEVÉ (CSV - pour Excel/banque)
+============================================================
+
+   Si ta banque ou bet365 te donne un fichier CSV :
+   1. Section "Importer un relevé (CSV)"
+   2. Clique le bouton et choisis ton fichier
+   3. Toutes les lignes s'ajoutent d'un coup !
+
+   📋 Format attendu du CSV (une ligne par dépense) :
+      nom,montant,type,categorie,date
+      Epicerie,120,expense,Alimentation,2026-11-03
+
+
+============================================================
+ PARTIE 8 : RECHERCHER + SAUVEGARDER
+============================================================
+
+   🔍 Barre de recherche = tape un mot pour retrouver une
+      transaction (nom ou catégorie).
+
+   💾 Bouton "JSON"  = sauvegarde TOUT ton budget dans un
+      fichier (garde-le précieusement, c'est ta backup).
+   📄 Bouton "CSV"   = sort tes transactions pour Excel.
+
+   🌙 Bouton en haut à droite = mode sombre / clair.
+
+
+============================================================
+ PARTIE 9 : MODIFIER LE CODE SUR GITHUB (pour plus tard)
+============================================================
+
+   Ton projet est sauvegardé sur GitHub :
+   github.com/matthieulapointe41/PROJET-BUDGET
+
+   Pour changer un truc :
+   1. Va sur le fichier (ex: public/style.css)
+   2. Clique l'icône crayon ✏️
+   3. Modifie, puis "Commit changes"
+   4. Retélécharge le projet (Code -> Download ZIP)
+   5. Remplace tes fichiers et relance l'app
+
+   💡 La couleur du fond se change dans style.css (les --green,
+      --gold, etc. tout en haut).
+
+
+============================================================
+ EN CAS DE PROBLÈME
+============================================================
+
+   ❓ "Je vois rien quand je clique"
+      -> Il faut que la fenêtre noire soit OUVERTE.
+         Lance l'icône "MATT APP BUGET" (menu Démarrer).
+
+   ❓ "L'adresse localhost marche pas"
+      -> Pareil : lance d'abord l'icône / le .bat.
+
+   ❓ "J'ai fermé la fenêtre noire"
+      -> Rouvre l'icône, c'est tout.
+
+   ❓ "Je veux changer mon fond d'écran"
+      -> Mets ta photo dans le dossier "public" et renomme-la
+         "wallpaper.jpg".
+
+
+============================================================
+   🔒 Rappel sécurité : tes données restent sur TON PC.
+   Rien n'est envoyé sur internet (sauf la lecture des soldes
+   crypto qui utilise des adresses PUBLIQUES).
+============================================================
+
+   © 2026 MATT APP BUGET - Fait avec ❤️ pour Matt.
