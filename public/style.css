@@ -1,0 +1,68 @@
+/* ============================================================
+   MATT APP BUGET - Feuille de style
+   Fond : public/wallpaper.jpg (ou .png)
+   ============================================================ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --glass: rgba(20,22,35,0.55); --border: rgba(255,255,255,0.12); --green:#38e08b; --red:#ff5d6c; --gold:#ffcf5d; --text:#f4f6fb; }
+body { font-family:'Segoe UI',system-ui,sans-serif; color:var(--text); min-height:100vh; position:relative; overflow-x:hidden; }
+.wallpaper { position:fixed; inset:0; z-index:-2; background:linear-gradient(135deg,#1a1c2e 0%,#2d1b4e 50%,#0f2027 100%); background-size:cover; background-position:center; }
+.wallpaper.has-image { background-image:url('wallpaper.jpg'); }
+.overlay { position:fixed; inset:0; z-index:-1; background:rgba(0,0,0,0.35); backdrop-filter:blur(2px); }
+.app { max-width:1200px; margin:0 auto; padding:28px 20px 60px; }
+.topbar { text-align:center; margin-bottom:28px; }
+.logo { font-size:2.4rem; letter-spacing:1px; font-weight:800; text-shadow:0 2px 18px rgba(0,0,0,0.5); }
+.logo span { background:linear-gradient(90deg,var(--green),var(--gold)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.tagline { opacity:0.8; margin-top:6px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:16px; margin-bottom:24px; }
+.card { background:var(--glass); border:1px solid var(--border); border-radius:16px; padding:18px 20px; display:flex; flex-direction:column; gap:6px; backdrop-filter:blur(10px); transition:transform .15s ease; }
+.card:hover { transform:translateY(-3px); }
+.card-label { font-size:0.85rem; opacity:0.75; text-transform:uppercase; letter-spacing:.5px; }
+.card-value { font-size:1.6rem; font-weight:700; }
+.card.income .card-value { color:var(--green); }
+.card.expense .card-value { color:var(--red); }
+.card.balance .card-value { color:var(--gold); }
+.card.worth .card-value { color:#7cc4ff; }
+.card.fixed .card-value { color:#ff9d5d; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.col { display:flex; flex-direction:column; gap:20px; }
+.panel { background:var(--glass); border:1px solid var(--border); border-radius:16px; padding:20px; backdrop-filter:blur(10px); }
+.panel h2 { font-size:1.1rem; margin-bottom:14px; }
+.form { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+.form input, .form select { flex:1 1 45%; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,0.08); color:var(--text); font-size:0.95rem; }
+.form input::placeholder { color:rgba(255,255,255,0.5); }
+.form .check { flex:1 1 100%; display:flex; align-items:center; gap:8px; font-size:0.9rem; opacity:.85; }
+.form button { flex:1 1 100%; padding:12px; border:none; border-radius:10px; background:linear-gradient(90deg,var(--green),#2bb673); color:#06231a; font-weight:700; cursor:pointer; font-size:1rem; transition:filter .15s; }
+.form button:hover { filter:brightness(1.1); }
+.list { list-style:none; display:flex; flex-direction:column; gap:8px; }
+.list li { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,0.06); padding:10px 12px; border-radius:10px; font-size:0.92rem; }
+.list .del { cursor:pointer; color:var(--red); font-weight:700; margin-left:10px; }
+.amount-in { color:var(--green); font-weight:700; }
+.amount-out { color:var(--red); font-weight:700; }
+.alerts { list-style:none; display:flex; flex-direction:column; gap:10px; }
+.alerts li { display:flex; justify-content:space-between; padding:12px 14px; border-radius:12px; font-size:0.92rem; border-left:4px solid; }
+.alert-red { background:rgba(255,93,108,0.15); border-color:var(--red); }
+.alert-orange { background:rgba(255,207,93,0.15); border-color:var(--gold); }
+.alert-green { background:rgba(56,224,139,0.12); border-color:var(--green); }
+.alerts .badge { font-size:0.8rem; opacity:0.9; }
+footer { text-align:center; margin-top:40px; opacity:0.6; font-size:0.85rem; }
+.goals { list-style:none; display:flex; flex-direction:column; gap:14px; }
+.goals li { background:rgba(255,255,255,0.06); padding:12px 14px; border-radius:12px; }
+.goals .goal-head { display:flex; justify-content:space-between; margin-bottom:8px; font-size:0.92rem; }
+.goals .bar { height:12px; background:rgba(255,255,255,0.12); border-radius:8px; overflow:hidden; }
+.goals .bar > span { display:block; height:100%; background:linear-gradient(90deg,var(--green),var(--gold)); border-radius:8px; }
+.goals .pct { font-size:0.8rem; opacity:0.8; margin-top:6px; }
+.hint { font-size:0.82rem; opacity:0.75; margin-bottom:10px; line-height:1.5; }
+.hint code { background:rgba(255,255,255,0.12); padding:1px 6px; border-radius:5px; }
+#importMsg { margin-top:10px; color:var(--green); }
+.theme-btn { position:absolute; top:24px; right:20px; width:46px; height:46px; border-radius:50%; border:1px solid var(--border); background:var(--glass); color:var(--text); font-size:1.3rem; cursor:pointer; backdrop-filter:blur(10px); transition:transform .15s; }
+.theme-btn:hover { transform:scale(1.1); }
+.search { width:100%; padding:10px 12px; margin-bottom:10px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,0.08); color:var(--text); }
+.export-row { display:flex; gap:10px; margin-bottom:14px; }
+.export-row button { flex:1; padding:9px; border:none; border-radius:10px; cursor:pointer; background:rgba(255,255,255,0.12); color:var(--text); font-weight:600; }
+.export-row button:hover { background:rgba(255,255,255,0.2); }
+body.light { --glass:rgba(255,255,255,0.72); --border:rgba(0,0,0,0.12); --text:#1b1d2b; }
+body.light .overlay { background:rgba(255,255,255,0.25); }
+body.light .form input, body.light .form select, body.light .search { background:rgba(0,0,0,0.05); color:#1b1d2b; }
+body.light .form input::placeholder { color:rgba(0,0,0,0.4); }
+body.light .list li, body.light .goals li { background:rgba(0,0,0,0.05); }
+@media (max-width:900px) { .cards { grid-template-columns:repeat(2,1fr); } .grid { grid-template-columns:1fr; } }
