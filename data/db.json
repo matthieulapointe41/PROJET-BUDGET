@@ -1,0 +1,27 @@
+{
+  "transactions": [
+    { "id": 1, "name": "Salaire", "amount": 2500, "type": "income", "category": "Revenu", "date": "2026-11-01" },
+    { "id": 2, "name": "Épicerie", "amount": 120, "type": "expense", "category": "Alimentation", "date": "2026-11-03" },
+    { "id": 3, "name": "Essence", "amount": 60, "type": "expense", "category": "Transport", "date": "2026-11-05" }
+  ],
+  "subscriptions": [
+    { "id": 1, "name": "Hydro-Québec", "amount": 85, "cycle": "Mensuel", "endDate": "2026-12-15", "autoRenew": true },
+    { "id": 2, "name": "Virgin Mobile", "amount": 45, "cycle": "Mensuel", "endDate": "2026-12-28", "autoRenew": true },
+    { "id": 3, "name": "Netflix", "amount": 18, "cycle": "Mensuel", "endDate": "2026-12-08", "autoRenew": true },
+    { "id": 4, "name": "Permis de conduire (SAAQ)", "amount": 92, "cycle": "Annuel", "endDate": "2027-03-20", "autoRenew": false }
+  ],
+  "wallets": [
+    { "id": 1, "name": "Ledger BTC 1", "chain": "BTC", "address": "362wHQDT14QnSW9urdVizyjf4LryJtJh9G", "manualBalance": null },
+    { "id": 2, "name": "Ledger BTC 2", "chain": "BTC", "address": "bc1qxg6knvgxhzeqqv2c3957dl8upyk22wmg2pugxp", "manualBalance": null },
+    { "id": 3, "name": "Ledger ETH", "chain": "ETH", "address": "0x8f2d7826824c0D2C3991B8b2242689c254575420", "manualBalance": null }
+  ],
+  "goals": [],
+  "fixedExpenses": [
+    { "id": 1, "name": "Loyer", "amount": 950, "category": "Logement", "dueDay": 1 },
+    { "id": 2, "name": "Hydro-Québec", "amount": 85, "category": "Énergie", "dueDay": 15 },
+    { "id": 3, "name": "Virgin (Internet & Cell)", "amount": 95, "category": "Télécom", "dueDay": 28 },
+    { "id": 4, "name": "Assurance", "amount": 120, "category": "Assurance", "dueDay": 5 },
+    { "id": 5, "name": "Gaz", "amount": 40, "category": "Énergie", "dueDay": 20 },
+    { "id": 6, "name": "Bouffe", "amount": 400, "category": "Alimentation", "dueDay": 1 }
+  ]
+}
